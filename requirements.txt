@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+onnxruntime
+mediapipe
+opencv-python
+numpy
+matplotlib
+psutil
+kagglehub
+qai-hub
+tqdm

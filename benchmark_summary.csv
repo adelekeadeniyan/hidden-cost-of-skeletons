@@ -1,0 +1,17 @@
+stage,dataset,pipeline,hardware,threads_or_mode,disk_mb,val_acc_pct,det_rate_pct,prep_ms,inf_ms,total_p50_ms,total_p95_ms,prep_share_pct,peak_mem_mb,qai_job_id
+Stage 1,NSL Static,MediaPipe + 1D-CNN,Kaggle CPU,1T IMAGE,7.57,70.62,74.6,18.03,0.15,18.08,20.02,99.2,,
+Stage 1,NSL Static,MediaPipe + 1D-CNN,Kaggle CPU,2T IMAGE,7.57,70.62,74.6,17.62,0.17,17.67,19.13,99.0,,
+Stage 1,NSL Static,MobileNetV4-Small,Kaggle CPU,1T,9.65,,100.0,1.12,3.97,5.07,5.58,22.0,,
+Stage 1,NSL Static,MobileNetV4-Small,Kaggle CPU,2T,9.65,,100.0,1.17,3.21,4.01,6.22,26.8,,
+Stage 1,NSL Static,EfficientNet-Lite0,Kaggle CPU,1T,13.04,99.64,100.0,1.23,14.40,15.58,16.89,7.9,,
+Stage 1,NSL Static,EfficientNet-Lite0,Kaggle CPU,2T,13.04,99.64,100.0,1.18,10.22,10.80,16.08,10.4,,
+Stage 1,NSL Static,MobileNetV4-Small,Galaxy S24 (SD 8 Gen 3),QAI Hub ONNX,9.65,,100.0,,0.245,,,,138.54,j5mrnjvyg
+Stage 1,NSL Static,EfficientNet-Lite0,Galaxy S24 (SD 8 Gen 3),QAI Hub ONNX,13.04,99.64,100.0,,0.412,,,,145.97,jp28k24xp
+Stage 1,NSL Static,1D-CNN (Classifier Only),Galaxy S24 (SD 8 Gen 3),QAI Hub ONNX,0.11,70.62,,,0.057,,,,123.81,jpye1974g
+Stage 1,NSL Static,MobileNetV4-Small,SD 7 Gen 4 QRD,QAI Hub ONNX,9.65,,100.0,,5.115,,,,156.05,jp8oql18g
+Stage 1,NSL Static,EfficientNet-Lite0,SD 7 Gen 4 QRD,QAI Hub ONNX,13.04,99.64,100.0,,12.273,,,,166.43,jgdwxj2l5
+Stage 1,NSL Static,1D-CNN (Classifier Only),SD 7 Gen 4 QRD,QAI Hub ONNX,0.11,70.62,,,0.028,,,,149.80,jgjxvj78p
+Stage 2,WLASL Video (30 clips),MediaPipe + 1D-CNN,Kaggle CPU,1T VIDEO,7.57,,65.6,15.43,0.14,14.45,21.78,99.1,,
+Stage 2,WLASL Video (30 clips),MediaPipe + 1D-CNN,Kaggle CPU,2T VIDEO,7.57,,65.6,15.30,0.18,14.46,22.57,98.8,,
+Stage 2,WLASL Video (30 clips),MobileNetV4-Small,Kaggle CPU,1T,9.65,,100.0,1.11,3.89,4.96,5.52,22.1,,
+Stage 2,WLASL Video (30 clips),MobileNetV4-Small,Kaggle CPU,2T,9.65,,100.0,1.14,3.09,4.09,5.81,26.9,,
